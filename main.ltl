@@ -1,0 +1,15 @@
+// ltl-yang-lite/main.ltl
+//
+// YANG 1.1 module parser subset for NETCONF configs.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("ltl-yang-lite v0.1.0")
+    io::println("YANG 1.1 module parser subset for NETCONF configs.")
+    0
+}
